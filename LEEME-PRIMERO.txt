@@ -1,0 +1,32 @@
+SIMPLY DJ — BETA 1
+App 0.2.0 para macOS 14 o posterior. Intel y Apple Silicon.
+
+1. Arrastra Simply DJ.app a Aplicaciones o a una carpeta tuya.
+2. Abre la app, elige una carpeta de música y haz doble clic en una canción.
+3. Empieza con volumen moderado y el ecualizador Plano.
+
+Esta beta tiene firma local, sin Developer ID ni notarización de Apple.
+Puede ser necesario autorizar manualmente su primera apertura.
+Lee la guía y decide si quieres probar esta beta:
+https://github.com/Leostop/Simply-DJ-Downloads/blob/main/INSTALL.md
+
+No se pide desactivar Gatekeeper ni ejecutar comandos de Terminal.
+Si macOS informa de malware o de un paquete dañado, detente y repórtalo.
+
+Prueba guiada de 10 minutos y soporte:
+https://github.com/Leostop/Simply-DJ-Downloads
+
+El código de Simply DJ sigue privado. No se incluyen canciones.
+La música original se lee sin modificarla; la caché compatible queda separada.
+No hay telemetría ni envío de audio. Los reportes de GitHub son públicos.
+
+Componentes de terceros:
+Esta app utiliza los programas separados FFmpeg/ffprobe 8.1.2,
+bajo LGPL 2.1 o posterior. Las licencias están dentro de la app.
+Fuentes exactas de FFmpeg y receta de compilación:
+https://github.com/Leostop/Simply-DJ-Downloads/releases/tag/v0.2.0-beta.1
+https://github.com/Leostop/Simply-DJ-Downloads/blob/main/ThirdParty/FFmpeg/BUILD.md
+
+La escucha y ventana en Apple Silicon físico están pendientes de validación.
+Revisa los demás límites antes de instalar:
+https://github.com/Leostop/Simply-DJ-Downloads/blob/main/KNOWN-ISSUES.md

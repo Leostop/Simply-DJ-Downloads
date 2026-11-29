@@ -1,0 +1,36 @@
+{
+  "channel": "beta",
+  "beta": 1,
+  "tag": "v0.2.0-beta.1",
+  "app_version": "0.2.0",
+  "minimum_macos": "14.0",
+  "architectures": [
+    "x86_64",
+    "arm64"
+  ],
+  "signature": "ad-hoc",
+  "notarized": false,
+  "application_source_public": false,
+  "functional_revision": "50b64acc4033827af46bf2b4fe21c724d5116b68",
+  "packaging_revision": "815d13e4c818646bec58c3a367f8e4c88b126210",
+  "physical_validation": {
+    "intel": "macOS 14.8.4",
+    "apple_silicon": false
+  },
+  "automated_test_groups": 20,
+  "functional_changes_from_0_2_0": false,
+  "assets": {
+    "Simply-DJ-0.2.0-beta.1-universal.zip": {
+      "bytes": 4929075,
+      "sha256": "2ed4383fbb7f4f806b7a92c564e30bb77102357d68ca01d74d9e8871b9740adf"
+    },
+    "ffmpeg-8.1.2.tar.xz": {
+      "bytes": 11710924,
+      "sha256": "464beb5e7bf0c311e68b45ae2f04e9cc2af88851abb4082231742a74d97b524c"
+    },
+    "SHA256SUMS.txt": {
+      "bytes": 189,
+      "sha256": "7274329505d5640b63c3a79208ef6af7b92b85f065bfdd14099c568f4630ff4d"
+    }
+  }
+}

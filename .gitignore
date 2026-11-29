@@ -1,0 +1,4 @@
+.DS_Store
+.local/
+Resources/
+ThirdParty/FFmpeg/ffmpeg-8.1.2.tar.xz

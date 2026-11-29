@@ -1,0 +1,34 @@
+name: Prueba completada
+description: Contar cómo resultó la prueba de diez minutos.
+title: "[Prueba Beta 1] "
+body:
+  - type: markdown
+    attributes:
+      value: "Gracias por probar la beta. Este reporte es público y opcional; no compartas archivos musicales ni datos personales."
+  - type: input
+    id: mac
+    attributes:
+      label: Mac, procesador y macOS
+    validations:
+      required: true
+  - type: input
+    id: output
+    attributes:
+      label: Salida de audio utilizada
+  - type: checkboxes
+    id: completed
+    attributes:
+      label: Pasos que funcionaron
+      options:
+        - label: Descargar, instalar y abrir
+        - label: Elegir carpeta y buscar música
+        - label: Reproducir, pausar y cambiar de canción
+        - label: Mover la reproducción
+        - label: Escuchar un crossfade
+        - label: Ajustar el ecualizador
+        - label: Cerrar y conservar ajustes/favoritos
+  - type: textarea
+    id: observations
+    attributes:
+      label: Observaciones y tiempo de uso
+      description: "Incluye formatos probados y cualquier corte o ruido; omite rutas personales."

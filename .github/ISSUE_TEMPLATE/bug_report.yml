@@ -1,0 +1,40 @@
+name: Reportar un problema
+description: Un fallo al instalar o usar Simply DJ Beta 1.
+title: "[Beta 1] "
+body:
+  - type: markdown
+    attributes:
+      value: "El reporte será público. No adjuntes canciones, contraseñas, índices ni rutas personales completas."
+  - type: input
+    id: mac
+    attributes:
+      label: Modelo de Mac y procesador
+      placeholder: "MacBook Pro Intel / Mac mini M2"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: Versión de macOS
+      placeholder: "14.8.4"
+    validations:
+      required: true
+  - type: input
+    id: audio
+    attributes:
+      label: Salida de audio
+      placeholder: "Altavoces internos, DAC USB y modelo, audífonos Bluetooth…"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para repetir el fallo
+      description: "Incluye la versión de la beta y el formato de audio; omite nombres/rutas privados."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Qué ocurrió y qué esperabas
+      description: "Copia el texto del error si aparece. Si es de audio, indica si otra app suena por la misma salida."
+    validations:
+      required: true
